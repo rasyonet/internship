@@ -76,6 +76,7 @@ These will be assessed silently during code review:
 - ⭐ Frontend using React, Angular, Blazor, or MVC
 - ⭐ Unit test project with meaningful coverage (xUnit or NUnit) — quality over quantity
 - ⭐ Additional design patterns, each commented and justified
+- 🐳 **Docker support** — a working `Dockerfile` and/or `docker-compose.yml` that runs the application with a single command
 
 ---
 
