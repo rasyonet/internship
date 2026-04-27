@@ -37,7 +37,7 @@ Build a **Financial Data Tracker** using .NET 6 or later. The application should
 - **Fetch** financial data from your chosen external API
 - **Store** relevant data in a local database
 - **Expose** a RESTful API for interacting with the stored data
-- **Provide** at least one meaningful analytical or aggregation view on the stored data
+- **Provide** at least one meaningful analytical or aggregation view (e.g., top N stocks by growth, average price over time, simple portfolio total value)
 
 The domain is intentionally open-ended — a stock watchlist, currency rate tracker, portfolio snapshot, or anything similar is acceptable, as long as it satisfies the requirements below.
 
@@ -50,11 +50,12 @@ The domain is intentionally open-ended — a stock watchlist, currency rate trac
 ### 🔴 Must Have
 
 - .NET 6 or later (Web API project)
-- At least one external financial API consumed
-- Data persisted in a database — SQLite, SQL Server / LocalDB, or MongoDB
-- Clean RESTful API endpoints
+- At least one external financial API integration
+- At least one analytical/aggregation use case
+- Data persisted in a database — SQLite, SQL Server / LocalDB, or MongoDB (at least one core entity (e.g., Stock, Currency))
+- Clean RESTful API endpoints (3–5 REST endpoints, CRUD + aggregation is sufficient)
 - OOP principles followed throughout the codebase
-- At least **one design pattern** consciously applied
+- Use at least one design pattern where it naturally fits. Avoid forcing patterns unnecessarily.
   - Add an **inline comment** where it is used, naming the pattern and briefly explaining why you chose it
   - Examples *(not limited to)*: Repository, Strategy, Decorator, Factory, Observer, Builder, CQRS
 - Swagger / OpenAPI enabled and functional
@@ -74,7 +75,7 @@ These will be assessed silently during code review:
 ### 🟢 Bonus
 
 - ⭐ Frontend using React, Angular, Blazor, or MVC
-- ⭐ Unit test project with meaningful coverage (xUnit or NUnit) — quality over quantity
+- ⭐ Include at least 1–2 meaningful unit tests (xUnit or NUnit) — quality over quantity
 - ⭐ Additional design patterns, each commented and justified
 - 🐳 **Docker support** — a working `Dockerfile` and/or `docker-compose.yml` that runs the application with a single command
 
@@ -93,7 +94,7 @@ These will be assessed silently during code review:
 ## Final Notes
 
 - No enforced architecture — but your choices must make sense
-- A small, clean, well-structured app beats a large, messy one every time
+- A small, clean, well-structured solution is preferred over a large, complex one.
 - If you made a trade-off or left something incomplete, **write it in your README** — this is a positive signal
 - Treat this as if you were shipping a small internal tool to a real team
 
